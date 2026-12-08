@@ -40,8 +40,8 @@ header img{height:38px}
   .tab{padding:8px 10px;font-size:11px;min-height:42px}
   #info{top:calc(126px + env(safe-area-inset-top,0px));max-height:27dvh}
   #info h1{font-size:16px}#info p,#info ol{font-size:13px}
-  #ar{top:calc(72px + env(safe-area-inset-top,0px));left:auto;right:10px;bottom:auto;width:auto;max-width:none;padding:0;background:transparent;border:0;border-radius:0}
-  #ar .arb{width:auto;min-height:34px;padding:6px 10px;margin:0;gap:6px;font-size:12px;box-shadow:0 2px 10px #08002b55}
+  #ar{display:block;top:calc(72px + env(safe-area-inset-top,0px));left:auto;right:10px;bottom:auto;width:max-content;max-width:calc(100vw - 20px);padding:0;background:transparent;border:0;border-radius:0}
+  #ar .arb{display:inline-flex;width:auto;min-height:34px;padding:6px 10px;margin:0;gap:6px;font-size:12px;box-shadow:0 2px 10px #08002b55}
   #ar .arb img{width:18px;height:18px}
   #ar small{display:none}
   #byline{right:10px;bottom:calc(164px + env(safe-area-inset-bottom,0px));font-size:10px}
@@ -69,4 +69,4 @@ header img{height:38px}
 <div class="ar" id="ar"></div>
 <div id="bar" aria-label="Controles de la escena"><button id="play" class="on" aria-label="Pausar o reanudar animación">Pausa</button><button id="rot" aria-label="Girar la escena">Girar</button><label style="font-size:13px">Velocidad <input id="spd" type="range" min=".2" max="1.5" step=".1" value="1" aria-label="Velocidad de animación"></label><button id="rst">Vista</button><button id="hid">Texto</button></div>
 <div id="load"><div><img src="logo_white.png" alt=""><span id="lt">Cargando escena 3D…</span></div></div>
-<script src="visor.js?v=mobile-2026-12-08d"></script></body></html>
+<script src="visor.js?v=mobile-2026-12-08e"></script></body></html>
