@@ -6,7 +6,7 @@ Proyecto interactivo de PRAAT Escuela de Vuelo para capacitación en primeros au
 
 ## Presentación
 
-Abre `index.html` desde un servidor web. Por ejemplo, ejecuta `python -m http.server 8000` en esta carpeta y visita `http://localhost:8000`.
+Abre la presentación en [GitHub Pages](https://davidfanvilla.github.io/sobrecargo/).
 
 ## Escenas
 
